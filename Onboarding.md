@@ -23,3 +23,12 @@ https://nodejs.org/en/download/
 https://getcomposer.org/Composer-Setup.exe
 
 Select your php.exe during setup
+
+# Laravel
+In your terminal, run: `composer global require "laravel/installer=~1.1"`
+
+You should now have access to the laravel command.  If you don't, try closing all terminal windows and file explorer windows. You may also need to add the /bin directory of composer to your PATH if it didn't happen automatically.
+
+Add to PATH: http://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/
+
+For more information, visit: https://laravel.com/docs/4.2
