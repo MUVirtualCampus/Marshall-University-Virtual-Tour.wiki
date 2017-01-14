@@ -1,0 +1,25 @@
+# PHP
+PHP version 7.1
+### Windows
+http://windows.php.net/download#php-7.1
+
+Look for: VC14 x64 Non Thread Safe (2016-Dec-02 07:19:37)
+
+1. After installing, copy php.ini-development and rename the copy to php.ini
+
+1. Open php.ini
+
+1. Uncomment the lines extension=php_mbstring.dll, extension=php_openssl.dll, and extension_dir = "ext"
+
+1. Save
+
+1. Install Visual C++ Redistributable for Visual Studio 2015 https://www.microsoft.com/en-us/download/confirmation.aspx?id=48145
+
+# NodeJS
+https://nodejs.org/en/download/
+
+# Composer
+### Windows
+https://getcomposer.org/Composer-Setup.exe
+
+Select your php.exe during setup
