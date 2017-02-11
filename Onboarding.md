@@ -9,7 +9,7 @@ Look for: VC14 x64 Non Thread Safe (2016-Dec-02 07:19:37)
 
 1. Open php.ini
 
-1. Uncomment the lines extension=php_mbstring.dll, extension=php_openssl.dll, and extension_dir = "ext"
+1. Uncomment the lines `extension=php_mbstring.dll`, `extension=php_openssl.dll`, `extension_dir = "ext"`, `extension=php_pdo_pgsql.dll`, and `extension=php_pgsql.dll`
 
 1. Save
 
