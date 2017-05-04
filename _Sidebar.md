@@ -1,0 +1,1 @@
+Note, after doing all this, you will need to run the commands 'npm install' and 'jspm install' in the repo you cloned down.  Also, the command to start php to test the site is 'php artisan serve'
